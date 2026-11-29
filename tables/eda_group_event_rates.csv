@@ -1,0 +1,11 @@
+group,event_rate,categories,category_months,modeled_categories
+Sweets & snacks,0.37083333333333335,4,480,4
+Grains & bakery,0.3273809523809524,7,840,6
+Processed & prepared foods,0.30520833333333336,8,960,8
+Household & personal care,0.17604166666666668,8,960,3
+Beverages,0.17261904761904762,7,840,3
+"Dairy, fats & oils",0.13095238095238096,7,840,2
+"Meat, fish & eggs",0.06666666666666667,14,1680,2
+Other goods & services,0.0630952380952381,7,840,1
+Food away from home,0.03347280334728033,4,478,0
+Fresh produce,0.023958333333333335,8,960,0
