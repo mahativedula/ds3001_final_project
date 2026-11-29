@@ -1,0 +1,19 @@
+variable,series_id,description,original_source,retrieved_via
+cpi_all,CUUR0000SA0,"CPI-U all items, NSA",BLS CPI,BLS API v2
+cpi_core,CUUR0000SA0L1E,"CPI-U all items less food and energy, NSA",BLS CPI,BLS API v2
+cpi_food_home,CUUR0000SAF11,"CPI-U food at home, NSA",BLS CPI,BLS API v2
+ppi_final,WPUFD4,"PPI final demand, NSA",BLS PPI,BLS API v2
+ppi_farm,WPU01,"PPI farm products, NSA",BLS PPI,BLS API v2
+ppi_proc_food,WPU02,"PPI processed foods and feeds, NSA",BLS PPI,BLS API v2
+ppi_fuels,WPU05,PPI fuels and related products and power,BLS PPI,BLS API v2
+ppi_rubber_plastic,WPU07,PPI rubber and plastic products,BLS PPI,BLS API v2
+ppi_paper,WPU09,"PPI pulp, paper, and allied products",BLS PPI,BLS API v2
+ppi_intermediate,WPUID61,PPI processed goods for intermediate demand,BLS PPI,BLS API v2
+unemployment,LNS14000000,"Unemployment rate, SA",BLS CPS,BLS API v2
+avg_hourly_earn,CES0500000003,"Average hourly earnings, private, SA",BLS CES,BLS API v2
+fed_funds,FEDFUNDS,Effective federal funds rate,Federal Reserve Board,FRED
+nasdaq,NASDAQCOM,NASDAQ Composite index,"Nasdaq, Inc.",FRED
+vix,VIXCLS,CBOE Volatility Index (VIX),Cboe Global Markets,FRED
+sentiment,UMCSENT,Index of consumer sentiment,University of Michigan,FRED
+oil_wti,DCOILWTICO,WTI crude oil spot price,U.S. Energy Information Administration,FRED
+yield_spread,T10Y2Y,10-year minus 2-year Treasury spread,Federal Reserve Board,FRED
