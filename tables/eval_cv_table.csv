@@ -1,0 +1,6 @@
+model,CV ROC AUC,CV avg. precision,Train - CV AUC gap,Best settings
+Category only,0.628 ± 0.015,0.436 ± 0.023,0.068,-
+Ridge logistic,0.598 ± 0.023,0.420 ± 0.035,0.109,C=0.1
+Lasso logistic,0.610 ± 0.021,0.430 ± 0.026,0.106,C=1
+Random forest,0.622 ± 0.034,0.445 ± 0.026,0.085,"max_depth=4, max_features=0.5, min_samples_leaf=10"
+Gradient boosting,0.631 ± 0.017,0.448 ± 0.025,0.131,"learning_rate=0.03, max_depth=4, min_samples_leaf=20"
